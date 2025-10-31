@@ -1,0 +1,103 @@
+body {
+    padding-top: 3.5rem;
+    background-color: #f8f9fa;
+}
+
+/* 导航栏样式 */
+.navbar-brand {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+/* 主内容区样式 */
+main {
+    padding: 20px;
+}
+
+/* 购物车侧边栏样式 */
+.cart-item {
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 5px;
+}
+
+.cart-summary {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* 商品卡片样式 */
+.card {
+    transition: transform 0.2s;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+    .card-img-top {
+        height: 120px;
+    }
+    
+    main {
+        padding: 10px;
+    }
+}
+
+/* 识别结果区域样式 */
+#predictionResult {
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 图片预览样式 */
+#imagePreviewContainer {
+    text-align: center;
+}
+
+/* 按钮样式 */
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-outline-primary {
+    color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-outline-primary:hover {
+    background-color: #0d6efd;
+    color: white;
+}
+
+/* 数量输入框样式 */
+.quantity-input {
+    background-color: white;
+}
+
+/* 订单表格样式 */
+.table th {
+    background-color: #f8f9fa;
+}
+
+/* 加载动画 */
+.spinner-border {
+    vertical-align: middle;
+}
