@@ -1,0 +1,84 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+vev/
+vev/*
+pyvenv.cfg
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.txt
+
+# Databases
+*.sqlite3
+*.db
+
+# Compiled binaries
+*.exe
+*.dll
+
+# Python egg
+*.egg
+
+# Notebook checkpoints
+/.ipynb_checkpoints/
+
+# Project-specific large files (do NOT upload large datasets or trained models to normal Git)
+# Dataset (contains many images)
+/data/
+
+# Trained model files and large exported models
+/best_model.pth
+*.pth
+*.pt
+*.onnx
+product_resnet50.onnx
+
+# Other large artifacts
+/share/
+
+# Keep build artifacts out
+dist/

@@ -1,0 +1,8 @@
+# Suggest Git LFS for large binary model files. To enable LFS:
+#   git lfs install
+#   git lfs track "*.pth" "*.pt" "*.onnx"
+# Then commit the .gitattributes file so other clones will use LFS for these types.
+*.pth filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.model filter=lfs diff=lfs merge=lfs -text
